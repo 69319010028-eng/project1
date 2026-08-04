@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "username": "admin_saraburi",
+    "email": "admin@saraburi.com",
+    "password": "password1234",
+    "name": "สมชาย รักสระบุรี",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "username": "traveler_joe",
+    "email": "joe@mail.com",
+    "password": "travelsaraburi",
+    "name": "จิรยุทธ์ เที่ยวเก่ง",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "username": "somying_trip",
+    "email": "somying@test.com",
+    "password": "hello2026",
+    "name": "สมหญิง มุ่งมั่น",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "username": "twz_user",
+    "email": "twz0801249169@gmail.com",
+    "password": "0801249169",
+    "name": "ผู้ใช้ใหม่ สระบุรี",
+    "role": "user"
+  }
+]
